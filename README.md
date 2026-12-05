@@ -1,7 +1,5 @@
 # videoteca
  Una videoteca digital almacena información de su catálogo en una matriz
-# -*- coding: utf-8 -*-
-# -*- coding: utf-8 -*-
 """
 Universidad Nacional Abierta y a Distancia - UNAD
 Curso: Fundamentos de Programación (213022) - Grupo 213022_10
